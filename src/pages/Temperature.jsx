@@ -4,7 +4,7 @@ export default function Temperature() {
   const [temperature, setTemperature] = useState(null);
 
   useEffect(() => {
-    fetch("https://username.pythonanywhere.com/api/temperature")
+    fetch("https://OTOOO.pythonanywhere.com/api/temperature")
       .then(res => res.json())
       .then(data => setTemperature(data.temperature))
       .catch(err => console.error(err));
